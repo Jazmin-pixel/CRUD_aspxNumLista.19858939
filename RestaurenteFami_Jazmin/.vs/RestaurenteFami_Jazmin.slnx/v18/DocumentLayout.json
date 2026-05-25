@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_05\\BD_LISTA_19858939\\RestaurenteFami_Jazmin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08226C16-F25C-4161-AC24-C35DA29027CB}|RestaurenteFami_Jazmin\\RestaurenteFami_Jazmin.csproj|C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_05\\BD_LISTA_19858939\\RestaurenteFami_Jazmin\\restaurentefami_jazmin\\restaurante.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08226C16-F25C-4161-AC24-C35DA29027CB}|RestaurenteFami_Jazmin\\RestaurenteFami_Jazmin.csproj|solutionrelative:restaurentefami_jazmin\\restaurante.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08226C16-F25C-4161-AC24-C35DA29027CB}|RestaurenteFami_Jazmin\\RestaurenteFami_Jazmin.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_05\\bd_lista_19858939\\restaurentefami_jazmin\\restaurentefami_jazmin\\restaurante.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{08226C16-F25C-4161-AC24-C35DA29027CB}|RestaurenteFami_Jazmin\\RestaurenteFami_Jazmin.csproj|solutionrelative:restaurentefami_jazmin\\restaurante.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Restaurante.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_05\\BD_LISTA_19858939\\RestaurenteFami_Jazmin\\RestaurenteFami_Jazmin\\Restaurante.aspx.cs",
+              "RelativeDocumentMoniker": "RestaurenteFami_Jazmin\\Restaurante.aspx.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_05\\BD_LISTA_19858939\\RestaurenteFami_Jazmin\\RestaurenteFami_Jazmin\\Restaurante.aspx.cs",
+              "RelativeToolTip": "RestaurenteFami_Jazmin\\Restaurante.aspx.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAAA0AAADJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T00:17:49.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Restaurante.aspx",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_05\\BD_LISTA_19858939\\RestaurenteFami_Jazmin\\RestaurenteFami_Jazmin\\Restaurante.aspx",
+              "RelativeDocumentMoniker": "RestaurenteFami_Jazmin\\Restaurante.aspx",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_05\\BD_LISTA_19858939\\RestaurenteFami_Jazmin\\RestaurenteFami_Jazmin\\Restaurante.aspx",
+              "RelativeToolTip": "RestaurenteFami_Jazmin\\Restaurante.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-24T23:50:13.751Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
